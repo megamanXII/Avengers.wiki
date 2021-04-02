@@ -4,4 +4,4 @@
 
 Que de seguro te será útil y te guiará a través de todo este repositorio.
 
-Para saber como instalar, ir a [How To Install](How To Install)
+Para saber como instalar, ir a [How To Install](https://github.com/megamanXII/Avengers/wiki/How-To-Install)
